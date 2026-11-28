@@ -3,7 +3,7 @@ title: "Publications"
 ---
 ## Peer-reviewed papers
 <div class="pub">
-Jensen, P.S., <strong>Pedersen, M.U.</strong>, Radu, C. and Sharp, P. (2026). “All in a Day's Work: Evidence from Danish Manorial Accounts on Labor, Seasonality, and Living Standards”. <em>European Review of Economic History</em>. 
+Jensen, P.S., <strong>Pedersen, M.U.</strong>, Radu, C. and Sharp, P. (2026). “All in a Day's Work: Evidence from Danish Manorial Accounts on Labor, Seasonality, and Living Standards”. <em>European Review of Economic History</em>, 30(3): 369-404. 
 <a href="https://doi.org/10.1093/ereh/heaf010" target="_blank">
 DOI
 </a>.
@@ -14,7 +14,7 @@ We use detailed microlevel data from the Danish Price History Project to estimat
 </div>
 
 <div class="pub">
-Borowiecki, K. J., <strong>Pedersen, M.U.</strong> and Palomeque, M. (2025). “Putting the Periphery on the Map: Tourism Activity Measured with Big Data”. <em>Tourism Economics</em>. 
+Borowiecki, K. J., <strong>Pedersen, M.U.</strong> and Palomeque, M. (2025). “Putting the Periphery on the Map: Tourism Activity Measured with Big Data”. <em>Tourism Economics</em>, 32(3): 609-637. 
 <a href="https://doi.org/10.1177/13548166251355678" target="_blank">
 DOI
 </a>.
@@ -38,7 +38,7 @@ International tourism statistics are notorious for being overly aggregated, lack
 
 
 <div class="pub">
-<strong>Pedersen, M.</strong>, Geloso, V. and Sharp, P. (2023). “Globalization and Empire: Market integration and international trade between Canada, the United States and Britain, 1750-1870”. <em>Social Science History</em>. 
+<strong>Pedersen, M.</strong>, Geloso, V. and Sharp, P. (2023). “Globalization and Empire: Market integration and international trade between Canada, the United States and Britain, 1750-1870”. <em>Social Science History</em>, 48(1):19-40. 
 <a href="https://doi.org/10.1017/ssh.2023.36" target="_blank">
 DOI
 </a>.
@@ -49,7 +49,7 @@ Wheat market integration between the US and the UK before the “first era of gl
 </div>
 
 <div class="pub">
-Marean, A. A., <strong>Pedersen, M.</strong> and Sharp, P. (2022). “‘Propitious contrast’: Romanian borrowing in a Balkan mirror, 1878-1913”. <em>Financial History Review</em>: 1-24. 
+Marean, A. A., <strong>Pedersen, M.</strong> and Sharp, P. (2022). “‘Propitious contrast’: Romanian borrowing in a Balkan mirror, 1878-1913”. <em>Financial History Review</em>, 30(1)100-123. 
 <a href="https://doi.org/10.1017/S0968565022000142" target="_blank">
 DOI
 </a>.
@@ -60,7 +60,7 @@ How was Romania able to borrow cheaply on the international capital markets befo
 </div>
 
 <div class="pub">
-Jensen, P. S., <strong>Pedersen, M.</strong>, Radu, C. and Sharp, P. (2022). “Arresting the Sword of Damocles: The transition to the post-Malthusian Era in Denmark”. <em>Explorations in Economic History</em>. 
+Jensen, P. S., <strong>Pedersen, M.</strong>, Radu, C. and Sharp, P. (2022). “Arresting the Sword of Damocles: The transition to the post-Malthusian Era in Denmark”. <em>Explorations in Economic History</em>, 84: 101437. 
 <a href="https://doi.org/10.1016/j.eeh.2021.101437" target="_blank">
 DOI
 </a>.
@@ -71,7 +71,7 @@ The Malthusian model is the subject of a fierce debate within economic history. 
 </div>
 
 <div class="pub">
-<strong>Pedersen, M.</strong> and Sharp, P. (2021). “The Cost of Ignorance: Reputational Mark-up in the Market for Tuscan Red Wines”. <em>Journal of International Wine Business Research</em>. 
+<strong>Pedersen, M.</strong> and Sharp, P. (2021). “The Cost of Ignorance: Reputational Mark-up in the Market for Tuscan Red Wines”. <em>Journal of International Wine Business Research</em>, 34(2): 257-277. 
 <a href="https://doi.org/10.1108/IJWBR-03-2021-0018" target="_blank">
 DOI
 </a>.
@@ -94,7 +94,7 @@ Originality/value: Unlike previous work, this paper investigates a limited area 
 </div>
 
 <div class="pub">
-Boberg-Fazlic, N., Lampe, M., <strong>Pedersen, M.</strong> and Sharp, P. (2021). “Pandemics and Protectionism: Evidence from the ‘Spanish’ flu”. <em>Humanities & Social Sciences Communications</em>. 
+Boberg-Fazlic, N., Lampe, M., <strong>Pedersen, M.</strong> and Sharp, P. (2021). “Pandemics and Protectionism: Evidence from the ‘Spanish’ flu”. <em>Humanities & Social Sciences Communications</em>, 8(145). 
 <a href="https://doi.org/10.1057/s41599-021-00833-7" target="_blank">
 DOI
 </a>.
@@ -105,7 +105,7 @@ The impact of COVID-19 on recent tendencies towards international isolationism h
 </div>
 
 <div class="pub">
-<strong>Pedersen, M.</strong>, Riani, C. and Sharp, P. (2021). “Malthus in Pre-industrial Northern Italy?”. <em>Journal of Population Economics</em>. 
+<strong>Pedersen, M.</strong>, Riani, C. and Sharp, P. (2021). “Malthus in Pre-industrial Northern Italy?”. <em>Journal of Population Economics</em>, 34: 1003-1026. 
 <a href="https://doi.org/10.1007/s00148-020-00812-3" target="_blank">
 DOI
 </a>.
@@ -146,3 +146,27 @@ Chapter 3, co-authored with Peter Sandholt Jensen, Paul Sharp, and Cristina Vict
 Chapter 4, co-authored with Paul Sharp and Vincent Geloso, adds to previous work by Sharp and Weisdorf (2013) studying the potential for wheat market integration between the US and the UK before the ‘first era of globalization’ in the second half of the nineteenth century. We add Canada to the story by including Canadian price data for wheat, as well as contemporary debates. We find that she faced similar barriers to the US, and that membership of the British Empire was therefore not a great benefit. We also describe the limitations she faced accessing the US market, in particular after American independence.
 </details>
 </div>
+
+## Research Reports
+<div class="pub">
+Borowiecki, K. J., & <strong>Pedersen, M. U.</strong> (2024). A Novel Application of Big Data to Measure Trends in Tourism: France, Spain and Denmark, January 2016-March 2022. Forum Vies Mobiles. 
+<a href="https://forumviesmobiles.org/sites/default/files/TOURCO%20report%20(V5).pdf" target="_blank">
+DOI
+</a>.
+</div>
+
+<div class="pub">
+Borowiecki, K. J., & <strong>Pedersen, M. U.</strong> (2024). Guidelines on the Use of European Structural and Investment Funds (INCULTUM Deliverable D6.2). Horizon 2020 Project INCULTUM.
+<a href="https://incultum.eu/wp-content/uploads/2023/11/INCULTUM-D3.3-Findings-Analysis-Report.pdf" target="_blank">
+DOI
+</a>.
+</div>
+
+<div class="pub">
+<strong>Pedersen, M. U.</strong>, Borowiecki, K. J., & Khan, S. A. (2023). Findings Analysis Report (INCULTUM Deliverable D3.3). Horizon 2020 Project INCULTUM. 
+<a href="https://incultum.eu/wp-content/uploads/2023/11/INCULTUM-D3.3-Findings-Analysis-Report.pdf" target="_blank">
+DOI
+</a>.
+</div>
+ 
+

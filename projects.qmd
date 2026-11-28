@@ -10,6 +10,18 @@ A Digital Infrastructure for Danish Trade and Tariff Statistics, 1830-2000 (DANT
 **Southern Jutland and Social Mobility of Minorities**, with Nina Boberg-Fazlic and Paul Sharp.
 
 ## Working papers
+Dahl, C.M., Li, Y.S., Nyholm, R.E., **Pedersen, M.U.** and Wray. A. (2026). “The American Medical Directory Panel: Comparing AI-Assisted and LLM Transcription with Manual Data 	Entry at Scale”. Available at arXiv and Zenodo. 
+<a href="https://arxiv.org/abs/2611.25218" target="_blank">
+arXiv
+</a>.
+<a href="https://zenodo.org/records/24391776" target="_blank">
+Zenodo
+</a>.
+<details class="abstract">
+<summary>*Abstract*</summary>
+How closely does machine transcription agree with manual double-entry data? We digitize the 1912 and 1921 editions of the American Medical Directory, a national register of US physicians with roughly 140,000 and 150,000 entries in the two volumes, and compare five machine-extraction workflows with a full-count double-entered manual transcription. Like many historical directories, the AMD is semi-structured rather than tabular, so errors arise from misreading the layout as well as the text. A script that parses commercial OCR text using rules written by coding agents recovers about 97 percent of manually transcribed records with similar precision, more than a multimodal language model workflow (gemini-2.0-flash) that reads the page images and the OCR text. When the two methods fail, they fail on partly overlapping sets of records, so reconciling their outputs raises both recall and precision to about 98 percent. An open-weight LLM pipeline run on a local GPU server falls between the parser and the multimodal workflow in recall, and replacing the commercial OCR model with an open-source alternative lowers its recall by only about 2 percentage points. As the manual transcription’s own error rate is unknown, these rates measure agreement rather than accuracy. Direct processing charges for the commercial OCR and multimodal workflow were about €0.03 per page, compared with €14.70 per page for manual transcription. We release the data and codebook under CC BY 4.0.
+</details>
+
 Boberg-Fazlic, N., **Pedersen, M.**, Ranestad, K., and Sharp, P. (2026). "Can Mass Schooling Open Elite Education? Evidence from Nineteenth-Century Norway". Available at SSRN. 
 <a href="http://dx.doi.org/10.2139/ssrn.7197542" target="_blank">
 DOI

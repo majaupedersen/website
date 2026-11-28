@@ -45,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a2c79769999addcc5074fc005b001d1c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,6 +73,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
 
 <link rel="stylesheet" href="styles.css">
@@ -165,6 +166,13 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="working-papers" class="level2">
 <h2 class="anchored" data-anchor-id="working-papers">Working papers</h2>
+Dahl, C.M., Li, Y.S., Nyholm, R.E., <strong>Pedersen, M.U.</strong> and Wray. A. (2026). “The American Medical Directory Panel: Comparing AI-Assisted and LLM Transcription with Manual Data Entry at Scale”. Available at arXiv and Zenodo. <a href="https://arxiv.org/abs/2611.25218" target="_blank"> arXiv </a>. <a href="https://zenodo.org/records/24391776" target="_blank"> Zenodo </a>.
+<details class="abstract">
+<summary>
+<em>Abstract</em>
+</summary>
+How closely does machine transcription agree with manual double-entry data? We digitize the 1912 and 1921 editions of the American Medical Directory, a national register of US physicians with roughly 140,000 and 150,000 entries in the two volumes, and compare five machine-extraction workflows with a full-count double-entered manual transcription. Like many historical directories, the AMD is semi-structured rather than tabular, so errors arise from misreading the layout as well as the text. A script that parses commercial OCR text using rules written by coding agents recovers about 97 percent of manually transcribed records with similar precision, more than a multimodal language model workflow (gemini-2.0-flash) that reads the page images and the OCR text. When the two methods fail, they fail on partly overlapping sets of records, so reconciling their outputs raises both recall and precision to about 98 percent. An open-weight LLM pipeline run on a local GPU server falls between the parser and the multimodal workflow in recall, and replacing the commercial OCR model with an open-source alternative lowers its recall by only about 2 percentage points. As the manual transcription’s own error rate is unknown, these rates measure agreement rather than accuracy. Direct processing charges for the commercial OCR and multimodal workflow were about €0.03 per page, compared with €14.70 per page for manual transcription. We release the data and codebook under CC BY 4.0.
+</details>
 Boberg-Fazlic, N., <strong>Pedersen, M.</strong>, Ranestad, K., and Sharp, P. (2026). “Can Mass Schooling Open Elite Education? Evidence from Nineteenth-Century Norway”. Available at SSRN. <a href="http://dx.doi.org/10.2139/ssrn.7197542" target="_blank"> DOI </a>.
 <details class="abstract">
 <summary>
@@ -592,6 +600,19 @@ We examine how the Great Fire of 1666 affected the spatial distribution of econo
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p><a href="https://portal.findresearcher.sdu.dk/en/persons/mup/" rel="me"><i class="bi bi-bank"></i> SDU Research Portal</a> · <a href="https://scholar.google.com/citations?user=N7Tip1QAAAAJ&amp;hl=en&amp;oi=ao" rel="me"><i class="ai ai-google-scholar"></i> Google Scholar</a> · <a href="https://orcid.org/0000-0001-8978-3010" rel="me"><i class="ai ai-orcid"></i> ORCID</a> · <a href="https://github.com/majaupedersen" rel="me"><i class="bi bi-github"></i> GitHub</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 

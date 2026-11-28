@@ -11,5 +11,5 @@ More recently, I joined a project aimed at transcribing and harmonising historic
 
 My research combines quantitative methods with detailed archival work and the construction of novel historical datasets from sources such as manorial accounts, biographies, student records, and trade statistics. Through this work, I have developed expertise in recovering, classifying, and analysing information from a wide range of historical sources.
 
-More recently, I have expanded my methodological toolbox through projects applying machine learning and large language models to economic history, opening new opportunities for large-scale source analysis and historical research.
+I have expanded my methodological toolbox through projects applying machine learning and large language models to economic history, opening new opportunities for large-scale source analysis and historical research.
 
